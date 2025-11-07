@@ -1,70 +1,81 @@
-# Getting Started with Create React App
+# ✨ Todo List 任务管理器
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+一个高颜值、功能全的现代化待办事项应用，让你的任务管理更高效、更愉悦。
 
-## Available Scripts
+![Todo List 预览图](preview.png)  
+*简洁美观的界面设计，兼顾功能性与视觉体验*
 
-In the project directory, you can run:
+## 📋 项目简介
 
-### `npm start`
+这是一款基于 React 构建的任务管理应用，采用模块化设计理念，提供直观的操作流程和优雅的视觉反馈。无论是日常琐事还是重要项目，都能帮你轻松掌控进度，告别拖延。
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ 核心功能
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| 功能 | 描述 |
+|------|------|
+| 📝 任务管理 | 流畅的添加、编辑、删除操作，支持回车键快速提交 |
+| ✅ 状态追踪 | 一键标记完成/未完成，完成项自动添加 strikethrough 样式 |
+| 🔍 智能搜索 | 实时过滤功能，快速定位特定任务 |
+| 📊 分类视图 | 支持"全部/未完成/已完成"三种视图切换 |
+| 🔄 拖拽排序 | 直观调整任务优先级，拖拽体验流畅自然 |
+| ⚡ 优先级标记 | 高/中/低三级优先级，视觉化区分重要程度 |
+| 🌓 主题切换 | 精心设计的浅色/深色模式，自动适应系统偏好 |
+| 💾 数据持久 | 本地存储自动备份，刷新/重启不丢失数据 |
+| 🎨 微动效 | 元素过渡动画，按钮交互反馈，提升使用体验 |
 
-### `npm test`
+## 🛠️ 技术栈与知识点
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 核心框架
+- **React 19**：函数组件与 Hooks 编程范式
+- **JavaScript (ES6+)**：箭头函数、解构赋值、展开运算符等特性
+- **CSS-in-JS**：内联样式与动态样式管理
 
-### `npm run build`
+### React 核心知识点
+- 状态管理：`useState` 与复杂状态更新
+- 副作用处理：`useEffect` 与本地存储交互
+- 列表渲染：`map` 方法与 key 属性优化
+- 事件处理：绑定、传递与防抖处理
+- 条件渲染：根据状态动态展示 UI
+- 组件设计：拆分与复用逻辑
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 第三方库应用
+- **framer-motion**：实现平滑过渡动画与微交互
+- **@dnd-kit**：提供高性能拖拽排序能力
+- **响应式设计**：适配不同屏幕尺寸
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 快速开始
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+# 克隆仓库
+git clone https://github.com/你的用户名/todo-list-app.git
+cd todo-list-app
 
-### `npm run eject`
+# 安装依赖
+npm install
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# 启动开发服务器
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+打开浏览器访问 http://localhost:3000 即可使用。
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📈 未来规划
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 功能增强
+- 📅 截止日期与日历视图
+- 🏷️ 任务标签与分类系统
+- 🔔 提醒通知功能
+- 📊 任务完成统计与报告
+- 批量操作与快捷命令
 
-## Learn More
+### 体验优化
+- ⌨️ 键盘快捷键支持
+- 📱 移动端触摸体验优化
+- 自定义主题与配色方案
+- 任务导入/导出功能
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 技术升级
+- 🔄 集成 TypeScript 提升代码健壮性
+- 🧪 添加单元测试与 E2E 测试
+- ☁️ 实现云端同步功能
+- 🚀 性能优化与 PWA 支持
